@@ -1,5 +1,7 @@
 # AI Learning Memory Graph
 
+An Intelligent Knowledge Capture, Visualization, and Personalized Learning Platform
+
 ## Project Description
 
 AI-powered learning platform that combines document processing,
