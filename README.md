@@ -8,6 +8,32 @@ AI-powered learning platform that combines document processing,
 RAG, AI assistance, knowledge graphs, visual learning,
 quizzes, flashcards, live AI notes, and analytics.
 
+The AI Learning Memory Graph is an AI-based learning platform designed to
+help students access, understand, organize, and revise educational content
+efficiently. It integrates Artificial Intelligence (AI), Retrieval-Augmented
+Generation (RAG), knowledge graphs, and learning analytics to provide a
+personalized and interactive learning experience. The platform includes user
+authentication, document uploading, PDF text extraction, AI-powered question
+answering, lecture note generation, visual learning, quiz generation, flashcards,
+and performance tracking. Uploaded documents are processed into text chunks,
+converted into embeddings, and stored in ChromaDB for semantic retrieval.
+When students ask questions, the RAG pipeline retrieves relevant information
+and generates context-aware responses using a locally hosted Large Language
+Model (LLM) through Ollama. The knowledge graph connects concepts
+through nodes and edges, helping students understand relationships between
+topics. AI-generated summaries, key points, quizzes, and flashcards support
+effective revision and self-assessment. The application uses React and Vite for
+the frontend, Python FastAPI for the backend, and SQLite for structured data
+storage. Speech-processing features enable lecture transcription and automated
+note generation. Analytics track quiz scores, learning progress, and study
+activity, while persistent storage maintains learning resources, notes, graph
+data, and assessment history across sessions. Overall, the AI Learning Memory
+Graph provides an integrated learning environment that combines intelligent
+document processing, contextual AI assistance, knowledge visualization, and
+personalized progress tracking. It aims to improve learning efficiency,
+strengthen knowledge retention, and help students develop a deeper
+understanding of their study materials.
+
 ## Technologies
 
 Backend:
