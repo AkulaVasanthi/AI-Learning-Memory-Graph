@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Python virtual environment
+.venv/
+venv/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Logs / temporary files
+*.log
+*.tmp
+
+# Node
+node_modules/
+
+# Frontend build output
+dist/
+
+# Local application data
+*.db
+*.sqlite
+*.sqlite3
+
+# RAG vector database
+chroma_db/
+
+# Uploaded files
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Generated test recordings
+backend/transcription/chunks/
+backend/transcription/full_chunks/
+backend/transcription/google_meet_chunks/
+backend/transcription/zoom_chunks/
+backend/transcription/test_audio.mpeg
+
+# Temporary files and backups
+backend/uvicorn-error.txt
+backend/app/main.py.phase9-backup
